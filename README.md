@@ -1,14 +1,14 @@
-# Client Portfolio — Tanishka Sen (Marketing Executive)
+# Marketing Portfolio — Tanishka Sen (Marketing Executive)
 
-A colorful, animated, single-page **client portfolio**, designed and developed end-to-end for **Tanishka Sen** — a Marketing Executive based in Dubai, UAE. Built with plain **HTML, CSS, and vanilla JavaScript** — no framework, no build step.
+A colorful, animated, single-page **marketing portfolio** for **Tanishka Sen**, a Marketing Executive based in Dubai, UAE. Designed and developed end to end. Built with plain **HTML, CSS, and vanilla JavaScript** — no framework, no build step.
 
-**Live site:** https://jateenyadav.github.io/client-portfolio/
+**Live site:** https://jateenyadav.github.io/marketing-portfolio/
 
-[![Client portfolio demo: hero, services roadmap, stacking projects, gallery lightbox, theme switch](docs/demo.gif)](docs/demo.mp4)
+[![Marketing portfolio demo: hero, services roadmap, stacking projects, gallery lightbox, theme switch](docs/demo.gif)](docs/demo.mp4)
 
 ▶ [Watch the full 20-second demo with sound](docs/demo.mp4)
 
-> Client work: a full-funnel marketing portfolio built from scratch.
+> A full-funnel marketing portfolio, designed and built from scratch.
 
 ## Highlights
 
